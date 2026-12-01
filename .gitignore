@@ -1,0 +1,15 @@
+.vscode
+.codex
+result
+old_result
+*.log
+**/__pycache__
+*.png
+note.md
+/build*/
+/runs/
+__pycache__/
+*.index
+*.hnsw
+*.fbin
+*.bin
